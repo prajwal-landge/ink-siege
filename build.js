@@ -13,6 +13,7 @@ fs.mkdirSync(distDir);
 const filesToCopy = [
   'index.html',
   'style.css',
+  'main.js',
   'audio.js',
   'bot.js',
   'game.js',
