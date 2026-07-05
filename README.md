@@ -68,31 +68,3 @@ You can configure the match to face different levels of AI:
 * **Unpredictable**: Dynamically shifts between styles mid-match.
 * **Power-up Hunters**: The bot AI will actively aim at and steer towards nearby spawned power-ups to steal them from you!
 
----
-
-## 🚀 Vercel Deployment
-
-Ink Siege deploys cleanly on Vercel with zero manual configuration, database requirements, or env vars:
-
-1. **Import the repository**: Connect your GitHub, GitLab, or BitBucket repository to Vercel.
-2. **Framework Auto-detect**: Vercel automatically detects `Vite` as the build tool.
-3. **Build Settings**: The default parameters are pre-configured:
-   * **Build Command**: `npm run build` (runs `node build.js` to compile asset links)
-   * **Output Directory**: `dist`
-4. **Deploy**: Click **Deploy** and your game is live!
-
----
-
-## 💻 Local Development
-
-To run the project locally:
-
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
-2. Start the hot-reloading dev server:
-   ```bash
-   npm run dev
-   ```
-3. Open `http://localhost:5173` in your browser.
